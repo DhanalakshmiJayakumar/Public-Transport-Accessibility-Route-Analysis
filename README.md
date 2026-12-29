@@ -80,5 +80,14 @@ Public Transport Accessibility & Route Analysis in Kerala/
 
 ## Project Limitations
 
+- The analysis is based on scheduled GTFS data and does not represent actual passenger ridership.
+- The dataset reflects a specific service period and may not represent the current transport network.
+- Passenger demand, ticketing information, and real-time vehicle movements are not included.
+- The analysis focuses on the available bus and ferry route information for Kochi.
+
+## Dashboard Preview
+<img width="1037" height="636" alt="Kochi_Public_Transport_Analysis png" src="https://github.com/user-attachments/assets/cdbad750-a2ea-4ed5-bc67-93d186293677" />
+
+
 
 
