@@ -78,7 +78,7 @@ Public Transport Accessibility & Route Analysis in Kerala/
 ├── README.md
 └── Project Documentation
 
-## Dashboard Preview
+## Project Limitations
 
-[Kochi Public Transport Analysis Dashboard](5-%20Power%20BI/Kochi_Public_Transport_Analysis.png)
+
 
